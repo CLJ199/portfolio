@@ -36,6 +36,7 @@
   .card .skills { font-size: 0.82rem; color: var(--muted); margin: 0 0 12px; }
   .card a.open { color: var(--accent); font-weight: 600; text-decoration: none; }
   .card a.open:hover { text-decoration: underline; }
+  .card .links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
   .note { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 16px; margin-top: 16px; color: var(--muted); font-size: 0.95rem; }
   footer { margin: 48px 0 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
   footer a { color: var(--accent); }
@@ -46,7 +47,7 @@
   <header>
     <h1>Juan Cloete</h1>
     <p class="tag">Web and software developer · Polokwane, South Africa</p>
-    <p class="lead">These are live, working versions of the projects described in my portfolio. Everything runs in your browser, with no sign-up and nothing to install. I am looking for a full-time software or web development role.</p>
+    <p class="lead">These are live, working versions of the projects described in my portfolio. Everything runs in your browser, with no sign-up and nothing to install. I am looking for a full-time role building and running AI-assisted systems, or in software and web development.</p>
     <div class="btns">
       <a class="btn primary" href="https://share.jotbird.com/sunny-mighty-javelina">Read my portfolio and resume</a>
       <a class="btn" href="mailto:cloetejuan99@gmail.com">cloetejuan99@gmail.com</a>
@@ -54,6 +55,20 @@
   </header>
 
   <main>
+    <h2>AI project</h2>
+    <p class="sub">Built with Claude Code. All data is made up.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Sun Desk Manager</h3>
+        <p>An AI team's morning for a made-up home services business. Agents sort new leads, summarise calls and draft replies, plain code checks every price and date, and a person approves each draft. Corrections become rules the drafter follows next time. Nothing is ever sent.</p>
+        <p class="skills">AI workflows · fact checks · human review · plain-English owner update · 24 automated tests</p>
+        <div class="links">
+          <a class="open" href="https://clj199.github.io/sun-desk-manager/">Try the dashboard →</a>
+          <a class="open" href="https://clj199.github.io/sun-desk-manager/watch.html">Watch the 98-second video →</a>
+        </div>
+      </article>
+    </div>
+
     <h2>Games</h2>
     <p class="sub">Built with HTML, CSS and JavaScript. No libraries.</p>
     <div class="grid">
