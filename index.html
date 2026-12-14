@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Juan Cloete | Project Showcase</title>
-<meta name="description" content="Live demos of web projects, games, study guides and 3D designs by Juan Cloete.">
+<title>Juan Cloete | Portfolio and resume</title>
+<meta name="description" content="Portfolio and resume of Juan Cloete: an AI workflow demo, live games, study guides, web projects and 3D designs.">
 <style>
   :root {
     --bg: #f7f8fa; --card: #ffffff; --text: #1b2230; --muted: #566074;
@@ -17,9 +17,10 @@
     }
   }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
   .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
-  header { padding: 48px 0 24px; }
+  header { padding: 48px 0 16px; }
   h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0 0 6px; }
   .tag { color: var(--muted); margin: 0 0 16px; font-size: 1.1rem; }
   .lead { max-width: 62ch; margin: 0 0 20px; }
@@ -27,8 +28,14 @@
   .btn { display: inline-block; padding: 9px 16px; border-radius: 8px; border: 1px solid var(--accent); color: var(--accent); text-decoration: none; font-weight: 600; }
   .btn.primary { background: var(--accent); color: var(--accent-ink); }
   .btn:hover, .btn:focus-visible { filter: brightness(1.1); }
+  nav.jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 20px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.95rem; }
+  nav.jump a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  nav.jump a:hover { text-decoration: underline; }
+  section { scroll-margin-top: 12px; }
   h2 { margin: 40px 0 6px; font-size: 1.4rem; }
+  h3.group { margin: 30px 0 4px; font-size: 1.15rem; }
   .sub { color: var(--muted); margin: 0 0 16px; }
+  .text { max-width: 70ch; margin: 0 0 12px; }
   .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; }
   .card h3 { margin: 0 0 4px; font-size: 1.05rem; }
@@ -38,6 +45,13 @@
   .card a.open:hover { text-decoration: underline; }
   .card .links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
   .note { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 16px; margin-top: 16px; color: var(--muted); font-size: 0.95rem; }
+  .skillrows { display: grid; gap: 8px; }
+  .skillrows p { margin: 0; }
+  .job { margin: 18px 0 0; }
+  .job h3 { margin: 0; font-size: 1.05rem; }
+  .job .meta { color: var(--muted); margin: 0 0 4px; font-size: 0.95rem; }
+  .job ul, .plain { margin: 4px 0 0; padding-left: 20px; }
+  .job li, .plain li { margin-bottom: 3px; }
   footer { margin: 48px 0 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
   footer a { color: var(--accent); }
 </style>
@@ -47,107 +61,214 @@
   <header>
     <h1>Juan Cloete</h1>
     <p class="tag">Web and software developer · Polokwane, South Africa</p>
-    <p class="lead">These are live, working versions of the projects described in my portfolio. Everything runs in your browser, with no sign-up and nothing to install. I am looking for a full-time role building and running AI-assisted systems, or in software and web development.</p>
+    <p class="lead">I teach coding and robotics, build web projects and games, and use AI every day to solve problems, research, design and build. Everything below is live and runs in your browser, with no sign-up and nothing to install. I am looking for a full-time role building and running AI-assisted systems, or in software and web development.</p>
     <div class="btns">
-      <a class="btn primary" href="https://share.jotbird.com/sunny-mighty-javelina">Read my portfolio and resume</a>
+      <a class="btn primary" href="#resume">Resume</a>
       <a class="btn" href="mailto:cloetejuan99@gmail.com">cloetejuan99@gmail.com</a>
+      <a class="btn" href="https://github.com/CLJ199">GitHub</a>
     </div>
+    <nav class="jump" aria-label="On this page">
+      <a href="#ai-project">AI project</a>
+      <a href="#about">About me</a>
+      <a href="#working-with-ai">Working with AI</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#resume">Resume</a>
+    </nav>
   </header>
 
   <main>
-    <h2>AI project</h2>
-    <p class="sub">Built with Claude Code. All data is made up.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Sun Desk Manager</h3>
-        <p>An AI team's morning for a made-up home services business. Agents sort new leads, summarise calls and draft replies, plain code checks every price and date, and a person approves each draft. Corrections become rules the drafter follows next time. Nothing is ever sent.</p>
-        <p class="skills">AI workflows · fact checks · human review · plain-English owner update · 24 automated tests</p>
-        <div class="links">
-          <a class="open" href="https://clj199.github.io/sun-desk-manager/">Try the dashboard →</a>
-          <a class="open" href="https://clj199.github.io/sun-desk-manager/watch.html">Watch the 98-second video →</a>
-        </div>
-      </article>
-    </div>
+    <section id="ai-project">
+      <h2>AI project</h2>
+      <p class="sub">Built with Claude Code. All data is made up.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Sun Desk Manager</h3>
+          <p>An AI team's morning for a made-up home services business. Agents sort new leads, summarise calls and draft replies, plain code checks every price and date, and a person approves each draft. Corrections become rules the drafter follows next time. Nothing is ever sent.</p>
+          <p class="skills">AI workflows · fact checks · human review · plain-English owner update · 24 automated tests</p>
+          <div class="links">
+            <a class="open" href="https://clj199.github.io/sun-desk-manager/">Try the dashboard →</a>
+            <a class="open" href="https://clj199.github.io/sun-desk-manager/watch.html">Watch the 98-second video →</a>
+          </div>
+        </article>
+      </div>
+      <p class="text" style="margin-top: 14px">I reviewed two live runs of the agents. On the first, every draft passed the code checks, and human review still found an invented call window and a dropped price promise. Those corrections became saved rules, and on the second run one rule turned out to be too broad.</p>
+    </section>
 
-    <h2>Games</h2>
-    <p class="sub">Built with HTML, CSS and JavaScript. No libraries.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Arcade Pinball</h3>
-        <p>A pinball machine with flippers, bumpers, slingshots, a spinner and rollover lanes. Sound is synthesised in the browser and your high score is saved.</p>
-        <p class="skills">Canvas · game loop · collision detection · Web Audio</p>
-        <a class="open" href="games/pinball.html">Play →</a>
-      </article>
-      <article class="card">
-        <h3>Tactical Battle Game</h3>
-        <p>A turn-based strategy game on a grid, played against a computer opponent that places units and picks targets using a scoring heuristic.</p>
-        <p class="skills">Game rules · AI decision-making · async turns</p>
-        <a class="open" href="games/battle-game.html">Play →</a>
-      </article>
-      <article class="card">
-        <h3>Tamagotchi, 8-bit LCD</h3>
-        <p>A handheld-LCD virtual pet drawn pixel by pixel, with three buttons, beeps and saved games.</p>
-        <p class="skills">Pixel rendering · state machine · persistence</p>
-        <a class="open" href="games/tamagotchi-8bit.html">Play →</a>
-      </article>
-      <article class="card">
-        <h3>Tamagotchi, classic</h3>
-        <p>A virtual pet with feeding, play, bathroom and health systems. Its mood changes with its needs.</p>
-        <p class="skills">Timers · UI state · event handling</p>
-        <a class="open" href="games/tamagotchi.html">Play →</a>
-      </article>
-      <article class="card">
-        <h3>Gear Ratio Tool</h3>
-        <p>Add and connect gears, pick a driver, and see the rotation direction and speed of every gear. Made to teach gear ratios in robotics.</p>
-        <p class="skills">Graph traversal · maths in code · canvas UI</p>
-        <a class="open" href="games/gear-ratios.html">Open →</a>
-      </article>
-    </div>
+    <section id="about">
+      <h2>About me</h2>
+      <p class="text">I am a web-focused software developer and IT professional. I was a Software and Security intern at Microsoft (2019 to 2020), and I now teach Coding &amp; Robotics and, at NCV level, System Analysis and Design, C# programming, Java, and Web development. Teaching has made me better at the parts of IT work that are easy to overlook: breaking a problem into small steps, explaining it clearly, documenting it, and building tools that other people can use without help.</p>
+      <p class="text">This page is my evidence. It shows work I have built and the skills behind it, and it says where I used AI tools and how.</p>
+    </section>
 
-    <h2>Interactive study guides</h2>
-    <p class="sub">Self-contained pages with built-in quizzes that I made for my Coding &amp; Robotics learners.</p>
-    <div class="grid">
-      <article class="card"><h3>Computational Thinking</h3><p>Study guide and interactive quiz.</p><a class="open" href="study-guides/computational-thinking.html">Open →</a></article>
-      <article class="card"><h3>Java Basics</h3><p>Study guide and interactive quiz.</p><a class="open" href="study-guides/java-basics.html">Open →</a></article>
-      <article class="card"><h3>Java Advanced</h3><p>Study guide and quiz for JGrasp and Java.</p><a class="open" href="study-guides/java-advanced.html">Open →</a></article>
-      <article class="card"><h3>JGrasp Interface</h3><p>A guided tour of the JGrasp editor, with a quiz.</p><a class="open" href="study-guides/jgrasp-interface.html">Open →</a></article>
-      <article class="card"><h3>HTML &amp; CSS Basics</h3><p>A beginner's guide to building web pages.</p><a class="open" href="study-guides/html-css-basics.html">Open →</a></article>
-      <article class="card"><h3>Microsoft Word Basics</h3><p>A step-by-step guide for new users.</p><a class="open" href="study-guides/ms-word-basics.html">Open →</a></article>
-    </div>
+    <section id="working-with-ai">
+      <h2>Working with AI</h2>
+      <p class="text">I use AI every day as a comprehensive assistant and code checker. Claude, including Claude Code, is my main tool. I use ChatGPT and Gemini as second opinions for ideas and research. I design the layout and content, build the first pieces myself, then review and correct what the tool produces, and I always say where AI was used.</p>
+      <p class="text">I do not believe AI should replace the human mind or abilities. It should enhance the abilities of the user by complementing and improving their skills.</p>
+    </section>
 
-    <h2>Web projects</h2>
-    <p class="sub">Front-end projects, written without a back end.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Intrinsic Designs</h3>
-        <p>A concept website for custom 3D-printed models. A price estimator updates as you change material, infill, layer height, size, quantity and finish.</p>
-        <p class="skills">Layout · JavaScript (written in TypeScript) · forms</p>
-        <a class="open" href="intrinsic-designs/index.html">Open →</a>
-      </article>
-      <article class="card">
-        <h3>Library Booking System</h3>
-        <p>A prototype with sign-in, booking, a 14-day return date and a personal book list. It is a demo: any name works and data stays in your browser.</p>
-        <p class="skills">Forms · validation · DOM · local storage</p>
-        <a class="open" href="booking-system/index.html">Open →</a>
-      </article>
-    </div>
+    <section id="projects">
+      <h2>Projects</h2>
+      <p class="sub">Most of these were made for educational purposes during my time as a teacher.</p>
 
-    <h2>3D design and making</h2>
-    <p class="sub">Files from my CAD and Blender work. STL files open in any slicer or 3D viewer.</p>
-    <div class="grid">
-      <article class="card"><h3>Sprocket</h3><p>Printable sprocket (STL).</p><a class="open" href="making/Sprocket.stl" download>Download STL →</a></article>
-      <article class="card"><h3>Tank track link</h3><p>1.85 mm printable track (STL).</p><a class="open" href="making/TankTrack1.85mm.stl" download>Download STL →</a></article>
-      <article class="card"><h3>Drive wheel</h3><p>Driven track wheel for a robotics build (STL).</p><a class="open" href="making/track_wheel_driven.stl" download>Download STL →</a></article>
-      <article class="card"><h3>Motor frame</h3><p>Frame for a small motor (STL).</p><a class="open" href="making/motorframe.stl" download>Download STL →</a></article>
-      <article class="card"><h3>Laser-cut coaster</h3><p>Vector artwork for engraving and cutting (SVG).</p><a class="open" href="making/Coaster1.svg">View SVG →</a></article>
-      <article class="card"><h3>Coaster frame</h3><p>Matching frame for the coaster (SVG).</p><a class="open" href="making/CoasterFrame.svg">View SVG →</a></article>
-    </div>
+      <h3 class="group">Games</h3>
+      <p class="sub">Built with HTML, CSS and JavaScript. No libraries.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Arcade Pinball</h3>
+          <p>A pinball machine in a single HTML file of about 1,000 lines, with flippers, bumpers, slingshots, a spinner, rollover lanes, drop targets and a curved launch rail. Sound is synthesised in the browser and your high score is saved.</p>
+          <p class="skills">Canvas · game loop · collision detection · Web Audio</p>
+          <a class="open" href="games/pinball.html">Play →</a>
+        </article>
+        <article class="card">
+          <h3>Tactical Battle Game</h3>
+          <p>A turn-based strategy game on a grid, about 4,000 lines. The computer opponent places its own units, picks targets with a scoring heuristic, remembers earlier shots and favours tiles near its hits.</p>
+          <p class="skills">Game rules · AI decision-making · async turns</p>
+          <a class="open" href="games/battle-game.html">Play →</a>
+        </article>
+        <article class="card">
+          <h3>Tamagotchi, 8-bit LCD</h3>
+          <p>A handheld-LCD virtual pet drawn pixel by pixel, with three buttons, beeps and saved games.</p>
+          <p class="skills">Pixel rendering · state machine · persistence</p>
+          <a class="open" href="games/tamagotchi-8bit.html">Play →</a>
+        </article>
+        <article class="card">
+          <h3>Tamagotchi, classic</h3>
+          <p>A virtual pet with feeding, play, bathroom and health systems. Its mood changes with its needs.</p>
+          <p class="skills">Timers · UI state · event handling</p>
+          <a class="open" href="games/tamagotchi.html">Play →</a>
+        </article>
+        <article class="card">
+          <h3>Gear Ratio Tool</h3>
+          <p>Add and connect gears, pick a driver, and see the rotation direction and speed of every gear. Made to teach gear ratios in robotics.</p>
+          <p class="skills">Graph traversal · maths in code · canvas UI</p>
+          <a class="open" href="games/gear-ratios.html">Open →</a>
+        </article>
+      </div>
 
-    <div class="note">Intrinsic Designs and the booking system are demos. They do not take real orders or accounts, and the email address on the Intrinsic Designs page is a placeholder. Some of the code was written with help from Claude, which I describe in my portfolio.</div>
+      <h3 class="group">Interactive study guides</h3>
+      <p class="sub">Self-contained pages with built-in quizzes that I made for my Coding &amp; Robotics learners.</p>
+      <div class="grid">
+        <article class="card"><h3>Computational Thinking</h3><p>Study guide and interactive quiz.</p><a class="open" href="study-guides/computational-thinking.html">Open →</a></article>
+        <article class="card"><h3>Java Basics</h3><p>Study guide and interactive quiz.</p><a class="open" href="study-guides/java-basics.html">Open →</a></article>
+        <article class="card"><h3>Java Advanced</h3><p>Study guide and quiz for JGrasp and Java.</p><a class="open" href="study-guides/java-advanced.html">Open →</a></article>
+        <article class="card"><h3>JGrasp Interface</h3><p>A guided tour of the JGrasp editor, with a quiz.</p><a class="open" href="study-guides/jgrasp-interface.html">Open →</a></article>
+        <article class="card"><h3>HTML &amp; CSS Basics</h3><p>A beginner's guide to building web pages.</p><a class="open" href="study-guides/html-css-basics.html">Open →</a></article>
+        <article class="card"><h3>Microsoft Word Basics</h3><p>A step-by-step guide for new users.</p><a class="open" href="study-guides/ms-word-basics.html">Open →</a></article>
+      </div>
+
+      <h3 class="group">Web projects</h3>
+      <p class="sub">Front-end projects, written without a back end.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Intrinsic Designs</h3>
+          <p>A concept website for custom 3D-printed models. A price estimator updates as you change material, infill, layer height, size, quantity and finish.</p>
+          <p class="skills">Layout · JavaScript (written in TypeScript) · forms</p>
+          <a class="open" href="intrinsic-designs/index.html">Open →</a>
+        </article>
+        <article class="card">
+          <h3>Library Booking System</h3>
+          <p>A prototype with sign-in, booking, a 14-day return date and a personal book list. It is a demo: any name works and data stays in your browser.</p>
+          <p class="skills">Forms · validation · DOM · local storage</p>
+          <a class="open" href="booking-system/index.html">Open →</a>
+        </article>
+      </div>
+
+      <h3 class="group">3D design and making</h3>
+      <p class="sub">Files from my CAD and Blender work. STL files open in any slicer or 3D viewer.</p>
+      <div class="grid">
+        <article class="card"><h3>Sprocket</h3><p>Printable sprocket (STL).</p><a class="open" href="making/Sprocket.stl" download>Download STL →</a></article>
+        <article class="card"><h3>Tank track link</h3><p>1.85 mm printable track (STL).</p><a class="open" href="making/TankTrack1.85mm.stl" download>Download STL →</a></article>
+        <article class="card"><h3>Drive wheel</h3><p>Driven track wheel for a robotics build (STL).</p><a class="open" href="making/track_wheel_driven.stl" download>Download STL →</a></article>
+        <article class="card"><h3>Motor frame</h3><p>Frame for a small motor (STL).</p><a class="open" href="making/motorframe.stl" download>Download STL →</a></article>
+        <article class="card"><h3>Laser-cut coaster</h3><p>Vector artwork for engraving and cutting (SVG).</p><a class="open" href="making/Coaster1.svg">View SVG →</a></article>
+        <article class="card"><h3>Coaster frame</h3><p>Matching frame for the coaster (SVG).</p><a class="open" href="making/CoasterFrame.svg">View SVG →</a></article>
+      </div>
+
+      <div class="note">Intrinsic Designs and the booking system are demos. They do not take real orders or accounts, and the email address on the Intrinsic Designs page is a placeholder. Some of the code across these projects was written with help from Claude, as described under Working with AI.</div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skillrows">
+        <p><strong>AI:</strong> Claude and Claude Code, ChatGPT and Gemini; reviewing and correcting AI output; checking drafts against source data; fact checks and automated tests.</p>
+        <p><strong>Programming and web:</strong> HTML, CSS and JavaScript, used daily and written by hand; TypeScript (a live price estimator); C#, C++, Java (JGrasp and Greenfoot) and Python; SQL database design and queries (SQL Server); React, which I am extending from my vanilla JavaScript background; publishing and hosting websites.</p>
+        <p><strong>Systems, security and testing:</strong> System Analysis and Design (storyboards, data-flow diagrams and system analysis in draw.io); software testing and code review; security best practices, vulnerability identification, and deploying and configuring security tools (from my Microsoft internship); server and network administration support.</p>
+        <p><strong>Design, CAD and making:</strong> FreeCAD, Onshape, AutoCAD, Fusion and TurboCAD; Blender, Maya, Substance Painter and Substance Designer; Inkscape and LightBurn for vector design and laser cutting; 3D printing from model preparation to slicing in Repetier-Host; K40 laser cutter operation.</p>
+        <p><strong>Electronics and robotics:</strong> Arduino and Raspberry Pi, microcontrollers and microprocessors; low-voltage circuits (stepper motors, servos and digital displays); LEGO EV3 programming.</p>
+        <p><strong>Documentation:</strong> technical writing, including study guides, step-by-step guidebooks, and assessment and marking guides.</p>
+      </div>
+    </section>
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <h3 class="group">Experience</h3>
+
+      <div class="job">
+        <h3>System Analysis, Design and Computer Programming Educator</h3>
+        <p class="meta">Curro Heuwelkruin Private College (NCV), Polokwane · January 2026 to present</p>
+        <ul>
+          <li>Teach System Analysis and Design (SAD) and Computer Programming using C# and SQL Server databases.</li>
+          <li>Design curriculum and lesson plans aligned to IEB and CAPS standards.</li>
+          <li>Write assessments that measure technical proficiency, and give feedback that helps learners improve.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Coding and Robotics Educator (also English, History and Geography)</h3>
+        <p class="meta">Curro Heuwelkruin, Polokwane · February 2025 to present</p>
+        <ul>
+          <li>Teach programming in HTML, CSS, JavaScript, Python, C#, C++ and Java as my main subject.</li>
+          <li>Teach robotics fundamentals: microprocessors and microcontrollers (Arduino, Raspberry Pi) and low-voltage applications such as stepper motors, servos and digital displays.</li>
+          <li>Teach engineering design and CAD workflows in FreeCAD, Onshape, AutoCAD and Blender.</li>
+          <li>Design and build browser-based learning tools and study guides in HTML, CSS and JavaScript (see Projects).</li>
+          <li>Set practical assessments (mini-PATs and exams) with marking guides, and contribute to moderation.</li>
+          <li>Wrote a step-by-step CoRo guidebook with annotated screenshots for beginners.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Intern, Software and Security Specialist</h3>
+        <p class="meta">Microsoft, Pretoria (remote) · 2019 to 2020 (NDA signed)</p>
+        <ul>
+          <li>Helped design, develop and test software applications.</li>
+          <li>Took part in code reviews to improve quality and maintainability.</li>
+          <li>Supported security best practices across the software development lifecycle.</li>
+          <li>Worked with the security team to find vulnerabilities in systems and applications.</li>
+          <li>Helped deploy and configure security tools, and supported the IT team with server and network administration.</li>
+          <li>I can only describe this work in general terms because of the NDA.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>English Teacher</h3>
+        <p class="meta">Pietersburg High School, Polokwane · 2021 to 2023 (part-time); January to March 2024 (temporary)</p>
+        <ul>
+          <li>Designed and delivered lesson plans and assessments aligned to the curriculum.</li>
+          <li>Developed instructional and study materials, which built the content-design skills I now apply to technical and EdTech material.</li>
+        </ul>
+      </div>
+
+      <h3 class="group">Education and certifications</h3>
+      <ul class="plain">
+        <li>Bachelor of Education, Senior Phase and FET Teaching, UNISA · 2020 to present (in progress)</li>
+        <li>Diploma, Microsoft App Development, CTU, Pretoria · 2018 to 2019</li>
+        <li>High School Diploma, Pietersburg High School, Polokwane · 2013 to 2017</li>
+        <li>Microsoft Certificate, App Development</li>
+        <li>TEFL Diploma</li>
+      </ul>
+
+      <h3 class="group">Languages</h3>
+      <p class="text">Afrikaans (fluent), English (fluent)</p>
+
+      <h3 class="group">How I learn</h3>
+      <p class="text">I am a proactive learner. I enjoy troubleshooting problems by approaching them like a puzzle, breaking them into smaller pieces to understand what makes them tick. If I want to know how to do something, I get to doing it. I expect failure and encourage it, because each hurdle is a lesson learned. It was my teaching method too: I encouraged my students to attempt a task before asking how it should be done.</p>
+    </section>
   </main>
 
   <footer>
-    Juan Cloete · <a href="mailto:cloetejuan99@gmail.com">cloetejuan99@gmail.com</a> · <a href="https://share.jotbird.com/sunny-mighty-javelina">Portfolio and resume</a>
+    Juan Cloete · Polokwane, Limpopo, South Africa · <a href="mailto:cloetejuan99@gmail.com">cloetejuan99@gmail.com</a> · <a href="https://github.com/CLJ199">GitHub</a><br>
+    I can share the source code or a live demo of any project here on request.
   </footer>
 </div>
 </body>
