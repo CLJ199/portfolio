@@ -13,6 +13,7 @@ Static HTML, CSS and JavaScript. No build step. Host the repository root with Gi
 - `making/`: STL and SVG files from my CAD work
 
 ## Changes
+- 2026-12-17: Teaching posts now end in August 2026 and the text is in the past tense. Added the independent client work (from August 2026) and a note on how I taught students to use AI (a building tool, not a replacement).
 - 2026-12-14: Merged the separate jotbird portfolio and resume page into `index.html`: About me, Working with AI, Projects, Skills and Resume sections. The page no longer links to the jotbird page.
 - 2026-12-14: Added an "AI project" card linking to Sun Desk Manager (its own site, https://clj199.github.io/sun-desk-manager/) and changed the intro line to say I am looking for AI-assisted systems work or software and web development.
 
